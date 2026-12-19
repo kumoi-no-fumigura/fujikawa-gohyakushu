@@ -1,13 +1,13 @@
 name: 訳の誤り
 description: 現代語訳の誤りや、よりよい訳を知らせる
-title: "[訳] 藤河五百首 "
+title: "[訳] 詠百首和歌（藤原為家） "
 labels: ["訳"]
 body:
   - type: input
     id: block
     attributes:
       label: 段落ID
-      description: "yaku/ の行頭にある ID（例: zkt-fujikawa-gohyakushu-0001）"
+      description: "yaku/ の行頭にある ID（例: zkt-fujikawa-gohyakushu-0005）"
     validations:
       required: true
   - type: textarea

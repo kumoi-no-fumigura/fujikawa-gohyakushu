@@ -1,17 +1,17 @@
 {
- "work": "藤河五百首",
+ "work": "詠百首和歌（藤原為家）",
  "work_id": "zkt-fujikawa-gohyakushu",
  "repo": "kumoi-no-fumigura/fujikawa-gohyakushu",
- "yomi": "ふじかわごひゃくしゅ",
- "category": "私家集",
+ "yomi": "えいひゃくしゅわか",
+ "category": "定数歌",
  "kind": "kashu",
- "era": "鎌倉初期",
- "author": "",
+ "era": "鎌倉中期",
+ "author": "藤原為家",
  "description": {
-  "kind": "私家集",
-  "era": "鎌倉初期",
-  "author": "",
-  "desc": "五百首の歌を収めた家集。作者は定まっていない。"
+  "kind": "定数歌（続国歌大観 第一冊）",
+  "era": "鎌倉中期",
+  "author": "藤原為家",
+  "desc": "藤原為家の百首。藤川の題による百首で、続国歌大観では拾遺愚草員外の末に「詠百首和歌　爲家卿」として収める。"
  },
  "editions": [
   {
@@ -34,71 +34,15 @@
  },
  "blocks": [
   {
-   "id": "zkt-fujikawa-gohyakushu-0001",
-   "pid": "873675",
-   "pages": [
-    84
-   ],
-   "no": null,
-   "kotobagaki": "寄草述懷",
-   "author": "",
-   "text": "引棄つる例も悲し掻つめしおどろの道の元の朽葉を",
-   "sachu": "",
-   "poems": [],
-   "jo": ""
-  },
-  {
-   "id": "zkt-fujikawa-gohyakushu-0002",
-   "pid": "873675",
-   "pages": [
-    84
-   ],
-   "no": null,
-   "kotobagaki": "寄木述懷",
-   "author": "",
-   "text": "九重のへの棟忘るなよ六十の友は朽てやみぬと",
-   "sachu": "",
-   "poems": [],
-   "jo": ""
-  },
-  {
-   "id": "zkt-fujikawa-gohyakushu-0003",
-   "pid": "873675",
-   "pages": [
-    84
-   ],
-   "no": null,
-   "kotobagaki": "逐日懷舊",
-   "author": "",
-   "text": "天の戶の明る日每に忍ぶとて知らぬ昔は立も歸らず",
-   "sachu": "",
-   "poems": [],
-   "jo": ""
-  },
-  {
-   "id": "zkt-fujikawa-gohyakushu-0004",
-   "pid": "873675",
-   "pages": [
-    84
-   ],
-   "no": null,
-   "kotobagaki": "社頭祝言",
-   "author": "",
-   "text": "祈るより神もさこそは願ふらめ君明かに民安くとは",
-   "sachu": "",
-   "poems": [],
-   "jo": ""
-  },
-  {
    "id": "zkt-fujikawa-gohyakushu-0005",
    "pid": "873675",
    "pages": [
     84
    ],
    "no": null,
-   "kotobagaki": "關路早春",
+   "kotobagaki": "春二十首　關路早春",
    "author": "",
-   "text": "木枯はて越えける春の便とや霞の關の名にも立つ覽",
+   "text": "休らはで越えける春の使とや霞の關の名にも立つ覽",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -124,7 +68,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "霞雨遠樹",
+   "kotobagaki": "霞隔遠樹",
    "author": "",
    "text": "花さかぬ四方の梢の春を待つとばかりの心へだつな",
    "sachu": "",
@@ -138,9 +82,9 @@
     84
    ],
    "no": null,
-   "kotobagaki": "縣中開爲",
+   "kotobagaki": "羇中聞鶯",
    "author": "",
-   "text": "N古古いいゝゝいて果なれや知らぬ野山の鶯の聲",
+   "text": "古巢いでゝ汝も旅寢の程なれや知らぬ野山の鶯の聲",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -154,7 +98,7 @@
    "no": null,
    "kotobagaki": "隣家竹鶯",
    "author": "",
-   "text": "のははほほれれものを輩垣のへだつる竹に鶯ぞ鳴く",
+   "text": "聲はなほ隱れぬものを荻垣のへだつる竹に鶯ぞ鳴く",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -168,7 +112,7 @@
    "no": null,
    "kotobagaki": "田邊若菜",
    "author": "",
-   "text": "秋ならでとはるべしとも知らざりし同じ田面に若菜をぞ摘",
+   "text": "秋ならでとはるべしとも知ざりし同じ田面に若菜をぞ摘",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -292,7 +236,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "故〓夕花",
+   "kotobagaki": "故鄕夕花",
    "author": "",
    "text": "見る人もなき故郷の梢にて暮るゝもやすき花の色哉",
    "sachu": "",
@@ -348,7 +292,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "橋邊款冬※",
+   "kotobagaki": "橋邊款冬",
    "author": "",
    "text": "徒にとはれし春を山吹の花にぞかこつ谷のかけはし",
    "sachu": "",
@@ -376,7 +320,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "卯花隱路",
+   "kotobagaki": "夏十首　卯花隱路",
    "author": "",
    "text": "夘の花の色にも猶や辿るらむ雪に紛ひし小野の細道",
    "sachu": "",
@@ -390,7 +334,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "初聞郭公-",
+   "kotobagaki": "初聞郭公",
    "author": "",
    "text": "數ならぬ身には習はぬ初音とて聞きても辿る郭公哉",
    "sachu": "",
@@ -446,7 +390,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "盧橋驚夢",
+   "kotobagaki": "盧橘驚夢",
    "author": "",
    "text": "夢ならで昔に通ふ名殘とや寢覺の袖に薰るたちばな",
    "sachu": "",
@@ -476,7 +420,7 @@
    "no": null,
    "kotobagaki": "野夕夏草",
    "author": "",
-   "text": "緒結ぶ夕になれば夏の野の草の茂みに分きぞ兼ぬる",
+   "text": "露結ぶ夕になれば夏の野の草の茂みに分きぞ兼ぬる",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -488,7 +432,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "湖底螢火",
+   "kotobagaki": "澗底螢火",
    "author": "",
    "text": "谷深み淺からぬ身の思とはよそに知られて飛ぶ螢哉",
    "sachu": "",
@@ -516,9 +460,9 @@
     84
    ],
    "no": null,
-   "kotobagaki": "秋二十首初秋朝風",
+   "kotobagaki": "秋二十首　初秋朝風",
    "author": "",
-   "text": "いつのまに吹變りけむ此ぬる朝けの袖の秋の初風",
+   "text": "いつのまに吹變りけむ此ねぬる朝けの袖の秋の初風",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -530,7 +474,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "閣月七夕",
+   "kotobagaki": "閏月七夕",
    "author": "",
    "text": "天の河あはぬ月を重ねてぞ同じ恨の數もそひける",
    "sachu": "",
@@ -544,7 +488,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "野亨夕萩",
+   "kotobagaki": "野亭夕萩",
    "author": "",
    "text": "秋萩の花も仇なる夕露に結ぶもかりの野邊の庵かな",
    "sachu": "",
@@ -588,7 +532,7 @@
    "no": null,
    "kotobagaki": "海上待月",
    "author": "",
-   "text": "渡の原いづくを波の限にて空ゆく月の影を待つらむ",
+   "text": "波の原いづくを波の限にて空ゆく月の影を待つらむ",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -600,7 +544,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "松聞夜月",
+   "kotobagaki": "松間夜月",
    "author": "",
    "text": "もる月の心盡しのつれなさも松にぞことに思知りぬる",
    "sachu": "",
@@ -644,7 +588,7 @@
    "no": null,
    "kotobagaki": "關路惜月",
    "author": "",
-   "text": "一夜宿るばかりの月影をとめずばつらし須磨の關守",
+   "text": "終夜宿るばかりの月影をとめずばつらし須磨の關守",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -672,7 +616,7 @@
    "no": null,
    "kotobagaki": "田家擣衣",
    "author": "",
-   "text": "まどろまで守ると計のしるし哉秋の田面に衣うつ也",
+   "text": "まどろまでもると計のしるし哉秋の田面に衣うつ也",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -700,7 +644,7 @@
    "no": null,
    "kotobagaki": "秋風滿野",
    "author": "",
-   "text": "行く色をば知ず武藏野やなべて草葉に秋風ぞ吹く",
+   "text": "變行く色をば知ず武藏野やなべて草葉に秋風ぞ吹く",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -712,9 +656,9 @@
     84
    ],
    "no": null,
-   "kotobagaki": "雛下聞蟲",
+   "kotobagaki": "籬下聞蟲",
    "author": "",
-   "text": "咲きみだす花の露に鳴く蟲や秋は千草に物思ふらむ",
+   "text": "咲きみだす花の籬に鳴く蟲や秋は千草に物思ふらむ",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -728,7 +672,7 @@
    "no": null,
    "kotobagaki": "紅葉寫水",
    "author": "",
-   "text": "谷川の淺瀬の水や增るら深き紅葉の色をうつして",
+   "text": "谷川の淺瀬の水や增るらむ深き紅葉の色をうつして",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -756,7 +700,7 @@
    "no": null,
    "kotobagaki": "露底槿花",
    "author": "",
-   "text": "ははなななやだなる露の色に立つ名を埋るゝ槿の花",
+   "text": "はかなしやあだなる露の色に立つ名を埋るゝ槿の花",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -770,7 +714,7 @@
    "no": null,
    "kotobagaki": "河邊菊花",
    "author": "",
-   "text": "變る霜やはおそき川風にほのかに出づる白菊の花",
+   "text": "色變る霜やはおそき川風にほのかに出づる白菊の花",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -784,7 +728,7 @@
    "no": null,
    "kotobagaki": "獨惜暮秋",
    "author": "",
-   "text": "止らずいかにせむとて行秋の我身一つに悲かる覧",
+   "text": "止らずばいかにせむとて行秋の我身一つに悲かる覽",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -796,7 +740,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "冬十首初冬時雨",
+   "kotobagaki": "冬十首　初冬時雨",
    "author": "",
    "text": "神無月哀は變るしるしにて秋より冬にふる時雨かな",
    "sachu": "",
@@ -824,9 +768,9 @@
     84
    ],
    "no": null,
-   "kotobagaki": "屋上聞被",
+   "kotobagaki": "屋上聞霰",
    "author": "",
-   "text": "晴はれし時雨の後の眞木の屋に音も變らで降る雪哉",
+   "text": "厭はれし時雨の後の眞木の屋に音も變らで降る霰哉",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -882,7 +826,7 @@
    "no": null,
    "kotobagaki": "水江寒蘆",
    "author": "",
-   "text": "難波潟入江の波は音立てヽ葦の枯葉に風もたまらず",
+   "text": "難波潟入江の波は音立てゝ蘆の枯葉に風もたまらず",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -922,7 +866,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "歲暮測水",
+   "kotobagaki": "歲暮澗水",
    "author": "",
    "text": "徒につもり重ねて行く年の日かずも知らぬ谷川の水",
    "sachu": "",
@@ -936,7 +880,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "戀二十首初尋緣戀",
+   "kotobagaki": "戀二十首　初尋緣戀",
    "author": "",
    "text": "誘ひくる霞の隙の春風にまだ見ぬ花の行へをぞとふ",
    "sachu": "",
@@ -964,9 +908,9 @@
     84
    ],
    "no": null,
-   "kotobagaki": "忍親服戀",
+   "kotobagaki": "忍親眼戀",
    "author": "",
-   "text": "無名ぞと云ても果ていかならむ親の護の背く身ならば",
+   "text": "無名ぞと云ても果ていかならむ親の諫の背く身ならば",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -978,7 +922,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "所不會戀",
+   "kotobagaki": "祈不逢戀",
    "author": "",
    "text": "いかに猶つれなからまし神だにも受ぬ契は程と知せば",
    "sachu": "",
@@ -1006,7 +950,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "兼厭ハ〓戀",
+   "kotobagaki": "兼厭曉戀",
    "author": "",
    "text": "憂きものと聞きし計の曉を別れぬさきの身に厭ふ哉",
    "sachu": "",
@@ -1034,9 +978,9 @@
     84
    ],
    "no": null,
-   "kotobagaki": "遇不會悉",
+   "kotobagaki": "遇不逢戀",
    "author": "",
-   "text": "面影は戀の中のつらさにて見しを忘る心ともがな",
+   "text": "面影は變ぬ中のつらさにて見しを忘る心ともがな",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -1062,7 +1006,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "疑其僞感",
+   "kotobagaki": "疑眞僞戀",
    "author": "",
    "text": "移りゆく人の心の僞は恨み果てぬるつらさなりけり",
    "sachu": "",
@@ -1090,7 +1034,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "被厭賊戀",
+   "kotobagaki": "被厭賤戀",
    "author": "",
    "text": "憂き乍ら數ならぬ身のつらさにも厭れて社思知ぬれ",
    "sachu": "",
@@ -1146,7 +1090,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "依戀所身",
+   "kotobagaki": "依戀祈身",
    "author": "",
    "text": "神だにも憂身の程を知られずば逢に替むと猶や祈らむ",
    "sachu": "",
@@ -1204,7 +1148,7 @@
    "no": null,
    "kotobagaki": "互恨絶戀",
    "author": "",
-   "text": "つらかりし心比べのたゝうきに思定めて遠かるらむ",
+   "text": "つらかりし心比べのたゞうきに思定めて遠かるらむ",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -1216,7 +1160,7 @@
     85
    ],
    "no": null,
-   "kotobagaki": "雜二十首曉更寢覺",
+   "kotobagaki": "雜二十首　曉更寢覺",
    "author": "",
    "text": "曉の鳥の鳴く音を知べにて寢覺の程は身に習ひぬる",
    "sachu": "",
@@ -1230,7 +1174,7 @@
     85
    ],
    "no": null,
-   "kotobagaki": "薄幕松風",
+   "kotobagaki": "薄暮松風",
    "author": "",
    "text": "吹く風も同じ綠の松がえに夕はなにと寂しかるらむ",
    "sachu": "",
@@ -1300,7 +1244,7 @@
     85
    ],
    "no": null,
-   "kotobagaki": "河水流〓",
+   "kotobagaki": "河水流淸",
    "author": "",
    "text": "千世をへて一度すめる川水の流は君ぞ酌べかりける",
    "sachu": "",
@@ -1384,7 +1328,7 @@
     85
    ],
    "no": null,
-   "kotobagaki": "月縣中友",
+   "kotobagaki": "月羇中友",
    "author": "",
    "text": "契らずよ別れし都のよはの月草の枕の友となれとは",
    "sachu": "",
@@ -1400,7 +1344,7 @@
    "no": null,
    "kotobagaki": "旅宿夜雨",
    "author": "",
-   "text": "都思ふ假寝の袖に降る雨やほさぬ淚の類ひなるらむ",
+   "text": "都思ふ假寢の袖に降る雨やほさぬ淚の類ひなるらむ",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -1414,7 +1358,7 @@
    "no": null,
    "kotobagaki": "海邊曉雲",
    "author": "",
-   "text": "隔てこし夜の間の雲や分るらむ顕れそむる沖つ白波",
+   "text": "隔てこし夜の間の雲や分るらむ顯れそむる沖つ白波",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -1468,7 +1412,7 @@
     85
    ],
    "no": null,
-   "kotobagaki": "逐日懐舊",
+   "kotobagaki": "逐日懷舊",
    "author": "",
    "text": "忍ばるゝその古は隔たりて待たぬ月日のなど積る覽",
    "sachu": "",
@@ -1493,16 +1437,16 @@
  "poems": [],
  "catalog": {
   "work_id": "zkt-fujikawa-gohyakushu",
-  "work": "藤河五百首",
-  "yomi": "ふじかわごひゃくしゅ",
-  "category": "私家集",
+  "work": "詠百首和歌（藤原為家）",
+  "yomi": "えいひゃくしゅわか",
+  "category": "定数歌",
   "order": 2007,
-  "era": "鎌倉初期",
-  "author": "",
-  "blocks": 104,
+  "era": "鎌倉中期",
+  "author": "藤原為家",
+  "blocks": 100,
   "chars": 2394,
-  "poems": 104,
-  "yaku": 104,
+  "poems": 100,
+  "yaku": 100,
   "editions": 1,
   "updated": "2026-11-02",
   "updated_at": "2026-11-02T05:05:47+09:00"
